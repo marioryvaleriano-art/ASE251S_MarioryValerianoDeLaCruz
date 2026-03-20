@@ -1,0 +1,157 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+/* FONDO ANIMADO */
+.light, .dark {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.light {
+  background: linear-gradient(-45deg, #d9b3ff, #f3e6ff, #e6ccff, #cc99ff);
+  background-size: 400% 400%;
+  animation: fondoAnimado 10s ease infinite;
+}
+
+.dark {
+  background: linear-gradient(-45deg, #1a001f, #2e003e, #3d0066, #000);
+  background-size: 400% 400%;
+  animation: fondoAnimado 10s ease infinite;
+  color: white;
+}
+
+/* TARJETA */
+.card {
+  width: 380px;
+  padding: 30px;
+  border-radius: 20px;
+
+  background: rgba(255, 255, 255, 0.75);
+  backdrop-filter: blur(10px);
+
+  box-shadow: 0 15px 40px rgba(0,0,0,0.3);
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+
+  gap: 10px;
+
+  animation: aparecer 1s ease;
+}
+
+/* FOTO */
+.foto {
+  width: 130px;
+  height: 130px;
+  border-radius: 50%;
+  border: 4px solid #a64dff;
+
+  transition: 0.4s;
+}
+
+.foto:hover {
+  transform: scale(1.15) rotate(5deg);
+}
+
+/* TEXTOS */
+h1 {
+  color: #6a00cc;
+  margin: 5px 0;
+}
+
+.subtitulo {
+  color: gray;
+}
+
+/* INFO */
+.info p {
+  margin: 2px;
+  font-size: 14px;
+}
+
+/* REDES */
+.redes {
+  margin: 10px 0;
+}
+
+.redes a {
+  margin: 0 10px;
+  text-decoration: none;
+  color: #8000ff;
+  font-weight: bold;
+}
+
+/* SKILLS */
+.skills {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+}
+
+.skills span {
+  background: linear-gradient(45deg, #a64dff, #8000ff);
+  color: white;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 13px;
+
+  transition: 0.3s;
+}
+
+.skills span:hover {
+  transform: scale(1.1);
+}
+
+/* PROYECTO */
+.proyecto {
+  background: rgba(255,255,255,0.6);
+  padding: 10px;
+  border-radius: 10px;
+}
+
+/* BOTONES */
+button {
+  padding: 10px 15px;
+  border: none;
+  border-radius: 15px;
+  background: linear-gradient(45deg, #a64dff, #8000ff);
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+
+  transition: 0.3s;
+}
+
+button:hover {
+  transform: scale(1.1);
+}
+
+/* EXTRA */
+.extra {
+  animation: aparecer 0.5s ease;
+}
+
+/* ANIMACIONES */
+@keyframes aparecer {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fondoAnimado {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
